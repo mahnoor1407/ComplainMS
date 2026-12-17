@@ -1,7 +1,0 @@
-
-.env
-.env.*
-!.env.example
-.vercel/
-*.sql
-create_admin.php
